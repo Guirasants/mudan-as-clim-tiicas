@@ -3,21 +3,15 @@ Um bot de Discord que conscientize sobre formas para diminuirmos a poluição, o
 
 # 🧪 Checklist de Testes do Projeto
 
-> Modelo para preencher em conjunto: turma + tutor.
-> Cada aluno pode usar este checklist para testar o próprio projeto ou o de um colega.
->
-> **Como usar:** clique no ✏️ (Edit) do GitHub, preencha os espaços vazios das tabelas e troque `[ ]` por `[x]` para marcar um item. Depois clique em **Commit changes**.
-
----
 
 ## 📋 Identificação
 
 | Campo | Preencher |
 |---|---|
-| Nome do projeto | |
-| Autor(es) do projeto | |
-| Testador(es) | |
-| Turma | |
+| Mudanças climáticas | |
+| Guilherme Santos | |
+| Matheus Muniz | |
+| python pro | |
 | Data do teste | |
 | Link do projeto | |
 | Versão testada | |
@@ -37,7 +31,7 @@ O que queremos verificar neste projeto? Marquem com a turma:
 
 **Objetivo principal definido pela turma:**
 
-> _escreva aqui_
+> Conscientizar as pessoas sobre as mudanças climáticas
 
 ---
 
